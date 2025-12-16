@@ -9,3 +9,34 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+
+.cuadricula {
+    display: flexbox;
+    justify-items: space-between 3px;
+    border: solid green 3px;
+    width: 100px;
+
+    box-shadow: 0 0 30px green;
+    font-size: 60px;
+    letter-spacing: 4px;
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 15px;
+    margin-top: 300%;
+
+
+}
+
+.container {
+    display: inline-block;
+    justify-content: space-between;
+
+}
+
+.fondo {
+    background-color: black;
+    background-size: cover;
+    height: 100vh;
+}
